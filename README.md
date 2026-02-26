@@ -50,4 +50,3 @@ Vercel을 사용하면 가장 쉽고 빠르게 배포할 수 있습니다:
 
 ---
 
-제작: [3679gug](https://github.com/3679gug)
